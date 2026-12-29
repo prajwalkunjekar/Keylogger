@@ -1,3 +1,4 @@
+![Keylogger](assets/Keylogger.jpg)
 # Keylogger
 
 The Keylogger is a Python program that logs keystrokes by monitoring keyboard events using the `pynput` library. It captures each keystroke and saves it to a text file named `keylog.txt`.
